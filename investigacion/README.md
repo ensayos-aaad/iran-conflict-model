@@ -30,9 +30,15 @@ El objetivo declarado del operador es poder sacar conclusiones con respaldo al c
 | [protocolo-evaluacion-cierre-2026.md](protocolo-evaluacion-cierre-2026.md) | **Prerregistro** | **Congelado el 25 oct 2026**: etiqueta `prerregistro-2026-10-25`, [registro en OSF](https://osf.io/xtrc8) y [sello de OpenTimestamps](sello-prerregistro-2026-10-25/LEEME.md). No se edita más |
 | [linea-base-k26n-2026-10.md](linea-base-k26n-2026-10.md) | Inventario de la conducta de Netanyahu del 6 al 25 oct, línea base de K26-N, más el contexto de EEUU antes de las midterms | 25 oct; se congela con el prerregistro |
 | [precios-mercado-2026-10-25.md](precios-mercado-2026-10-25.md) | Precios de mercado de referencia (sección 6.5 del prerregistro) | 25 oct; se congela con el prerregistro |
-| [registro-errores.csv](registro-errores.csv) | Quién detectó y quién corrigió cada error | 36 filas (24 oct); se agregan filas en cada seguimiento |
+| [registro-errores.csv](registro-errores.csv) | Quién detectó y quién corrigió cada error | 55 filas al 21 nov (E01–E55); solo se agregan filas |
 | [especificacion-protocolo.md](especificacion-protocolo.md) | El protocolo de seguimiento especificado como artefacto | SEG v1.0 (10 oct) |
-| [diseno-experimento-ab.md](diseno-experimento-ab.md) | La S16 en dos brazos: Claude solo frente al protocolo completo. Gemini no puede ser un brazo, porque es el segundo evaluador | Borrador (31 oct); lo revisa ChatGPT y se congela antes de empezar la S16; el análisis puede esperar a 2027 |
+| [diseno-experimento-ab.md](diseno-experimento-ab.md) | La S16 en dos brazos: Claude solo frente al protocolo completo. Gemini no puede ser un brazo, porque es el segundo evaluador | **Congelado el 1 nov 2026** (etiqueta `diseno-ab-2026-11-01`), después de dos rondas de revisión de ChatGPT. Brazo A el 9 nov; brazo B = S16 el 9 nov; moneda X/Y el 9 nov |
+| [ab-s16/](ab-s16/) | Material del experimento A/B: preguntas comunes, brazo A (no se abre hasta enero), registro del día C y clave X/Y (nunca se entrega a Gemini) | Cerrado el 9 nov 2026 |
+| [inventario-k26n-posterior-2026-11.md](inventario-k26n-posterior-2026-11.md) | Inventario de la conducta de Netanyahu del 28 oct al 17 nov, para comparar con la línea base. Sin calificar | 21 nov 2026 |
+| [interconexiones-candidatas-2026-11-21.md](interconexiones-candidatas-2026-11-21.md) | 13 noticias del operador verificadas, patrones candidatos con lectura adversa y predicciones I-1 a I-4 | 21 nov 2026; incluye la fotografía del día |
+| [img/2026-11-21-fotografia.png](img/2026-11-21-fotografia.png) | Fotografía del 21 nov: solo hechos verificados, sin pronósticos ni precios | 21 nov 2026 |
+| [proyecciones-claude-2026-11-21.md](proyecciones-claude-2026-11-21.md) | Proyecciones de Claude C-01 a C-20 y su métrica de éxito. **Se recomienda que el operador no lo lea hasta después de calificar en enero** | 21 nov 2026 |
+| [declaraciones-operador.md](declaraciones-operador.md) | Declaraciones del operador sobre su saturación y su papel, citadas textualmente; se leen junto a sus calificaciones | Solo se agregan entradas |
 
 ## Reglas de esta carpeta
 
@@ -54,7 +60,8 @@ El objetivo declarado del operador es poder sacar conclusiones con respaldo al c
 | 3 nov 2026 | Midterms en EEUU: se resuelve 3.1; cierran las ventanas de P-1 (que ya parece Sí) y P-3 |
 | 4 nov 2026 | Fin de la pausa declarada por Trump. Abren las ventanas de T1 (hasta el 31 dic) y K26-T (hasta el 2 ene 2027) |
 | 17 nov 2026 | Fin de la ventana de K26-N: ya se puede comparar con la línea base |
-| 18–19 nov 2026 | APEC de Shenzhen, con una posible cumbre Trump-Putin-Xi (contexto para el ítem 3.8) |
+| 18–19 nov 2026 | APEC de Shenzhen: primera cumbre Trump-Putin-Xi (19 nov) |
+| 21 nov 2026 | Inventario de K26-N, interconexiones, proyecciones de Claude, fotografía del día y declaraciones del operador |
 | 29 nov 2026 | Elecciones anticipadas en España (contexto para la S16) |
 | 3 dic 2026 | Fusilamiento transmitido en vivo por el Pentágono (caso de prueba de las "cortinas de humo") |
 | 31 dic 2026 | Corte del Grupo 3: se resuelven 3.2–3.6, P-2 y T1 |
@@ -73,14 +80,16 @@ Se marcan aquí a medida que se cumplen, con su fecha.
 **Seguimientos**
 - [x] Decidir si se hace el experimento A/B (31 oct: sí, en versión mínima, con revisión externa de ChatGPT)
 - [x] Revisar `diseno-experimento-ab.md` con ChatGPT (hasta dos rondas) y congelarlo **antes** de empezar la S16 (1 nov: dos rondas; congelado con la etiqueta `diseno-ab-2026-11-01`)
-- [ ] S16, sugerida entre el 5 y el 10 de noviembre, después de las midterms. El operador junta su lista de prensa desde el 27 de octubre. Ya hay temas anotados para la S16 en la sección 5 de la línea base: Lula, las protestas en Europa y Starlink en Ucrania
-- [ ] S17, sugerida después del 17 de noviembre, para cerrar K26-N
+- [x] S16 = brazo B del A/B (9 nov: `simulaciones/2026-11-09-sesion-16-seguimiento-extraoficial.md`)
+- [x] En lugar de una S17 completa, solo el inventario de K26-N (21 nov, decisión del operador por saturación)
+- [ ] Auditoría externa del proceso del 21 nov con ChatGPT u otra IA, nunca Gemini ([prompts/2026-11-21/P1-auditoria-externa-proceso.md](../prompts/2026-11-21/P1-auditoria-externa-proceso.md)); puede esperar a enero
 - [ ] Agregar filas a `registro-errores.csv` en cada seguimiento
 
 **Evaluación (enero de 2027)**
 - [ ] Claude prepara el archivo de fuentes de resolución: solo enlaces y citas, sin conclusiones ni calificaciones. El operador revisa que no las tenga
 - [ ] El operador crea una Gem nueva, "Evaluador ICM 2027", siguiendo el anexo A del prerregistro, y archiva su respuesta en `prompts/2027-01-.../`
-- [ ] El operador califica por separado, sin ver la calificación de Gemini
+- [ ] El operador califica por separado, sin ver la calificación de Gemini. **Orden sugerido:** primero califica, después mira la fotografía y al final lee el resto
+- [ ] Experimento A/B: búsquedas fijas del anexo D (3 al 10 ene), código de puntuación que reproduzca T-1 a T-9, clasificación de la contaminación y una Gem distinta con el anexo B
 - [ ] Construir el pipeline en Python: Brier por ítem con intervalos por *bootstrap*, entropía y métricas del registro de errores. Claude puede programarlo, pero no califica
 - [ ] Aplicar la tabla de la sección 7 del prerregistro tal cual y publicar el veredicto, sea "humo" o "valor"
 

@@ -692,3 +692,15 @@ S15 escribió que "los bombardeos de EEUU sobre Irán son lo único que se detuv
 
 *Seguimiento generado el 9 de noviembre de 2026 — tercera pasada de P6 sobre el ICM v0.2.0 clausurado y brazo B del experimento A/B. No es una sesión formal ni reabre el modelo.*
 *"Ya se cumpla o no, quien dictará las cosas va a ser la historia."*
+
+---
+
+## REGISTRO POSTERIOR A S16 — puntero (21 noviembre 2026)
+
+Esto no es un seguimiento nuevo: no tiene escenarios ni dashboard. Es solo un puntero para la trazabilidad. Todo lo producido después de la S16 vive en la línea de investigación sobre el método: **[investigacion/README.md](investigacion/README.md)**.
+
+El 21 de noviembre se agregaron el inventario de K26-N, la verificación de 13 noticias del operador y la fotografía del día, que muestra solo hechos verificados, sin pronósticos:
+
+![Fotografía del 21 de noviembre de 2026: mapa de actores, lo que se ve por frente y línea de tiempo](investigacion/img/2026-11-21-fotografia.png)
+
+Los pronósticos congelados (prerregistro, S16 y experimento A/B) se califican en enero de 2027, de forma independiente, por el operador y por Gemini. Claude no califica.
