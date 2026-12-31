@@ -67,7 +67,8 @@ Haz la fase 1:
 2. Expediente del A/B con las búsquedas fijas del anexo D, tal cual, archivando
    todos los resultados.
 3. Una hoja corta en blanco, en Word y en PDF, lista para imprimir, para mí y para
-   otras personas, según la sección "Contenido de la hoja corta" de la guía.
+   otras personas, según la sección "Contenido de la hoja corta" de la
+   guía. Parte del borrador de investigacion/evaluacion-2027-01/ y agrega las fuentes.
 4. Dos carpetas de paquete para Gemini, fuera del repositorio, solo con los
    archivos permitidos en cada una.
 
@@ -99,21 +100,16 @@ Anota mi respuesta y mi razón con mis palabras.
 - [ ] Guardé mi hoja según "Dónde se guarda cada hoja". **Desde aquí no la cambio.**
 - [ ] O bien: decidí no llenarla, y Claude lo dejó declarado antes de la fase 3.
 
-**Contenido de la hoja corta.** Una pregunta por bloque, con la regla en palabras sencillas, las fuentes impresas (medio, fecha y cita textual, no solo el enlace), las casillas SÍ / NO / INDETERMINADO / NO PUEDO JUZGAR y una línea para la razón. Son 13 preguntas:
+**Contenido de la hoja corta.** Son dos documentos: un **cuadernillo** con las 11 preguntas, sus reglas en palabras sencillas y citas cortas en español, y una **hoja de respuestas** de una sola hoja por ambos lados. En cada fila se encierran dos números, uno de respuesta y otro de seguridad. La correspondencia con los ítems congelados está en [evaluacion-2027-01/LEEME.md](evaluacion-2027-01/LEEME.md).
 
-| Grupo | Ítems |
-|---|---|
-| Prerregistro, Grupo 3 | 3.1 a 3.6 (3.2 a 3.6 son también Q1 a Q5) |
-| Estructura | T1 y K26-T |
-| Predicciones | P-1, P-2 (es también Q6) y P-3 |
-| Solo del A/B | Q7 y Q8 |
-
+- **Códigos:** 1 = SÍ, 0 = NO, 8 = NO ALCANZA (INDETERMINADO), 9 = NO SÉ (NO PUEDO JUZGAR). **No se suman:** no hay puntaje total.
+- **Lectura rápida:** un semáforo por fila dice qué auditar primero en la fase 6. No dice si el método acertó.
 - **No lleva** probabilidades, hipótesis, nombres de escenarios ni pistas de qué respuesta favorece al método.
-- **Queda fuera** 3.7, que ya estaba resuelto, y K26-N, porque exige comparar dos inventarios. K26-N puede ofrecerse aparte a quien tenga formación en el tema.
-- **El texto simplificado no cambia la regla.** La regla congelada va completa en un anexo de la hoja, y si hay diferencia, vale ella.
+- **Queda fuera** 3.7, que ya estaba resuelto, y K26-N, porque exige comparar dos inventarios.
+- **Qué vale:** las respuestas dicen qué muestran las citas que escogió Claude. No son una investigación propia de cada persona, y el informe debe decirlo.
 
 **Si participan otras personas (meta: dos o más; mínimo, una):**
-- [ ] Cada una llena su hoja **sola**, sin hablarlo con las demás ni conmigo y sin usar una IA. Puede buscar más fuentes por su cuenta; si lo hace, las anota.
+- [ ] Cada una llena su hoja **sola**, sin hablarlo con las demás ni conmigo. No necesita buscar nada. Si buscó o usó una IA, lo marca al final de la hoja; no se le reclama.
 - [ ] No le conté qué predijo el método, qué espero que salga ni qué respondió otra persona.
 - [ ] Si pregunta por una regla, le leo la regla. No le sugiero la respuesta.
 - [ ] Anotó su formación u ocupación, si me conoce y si ya sabía algo del proyecto.

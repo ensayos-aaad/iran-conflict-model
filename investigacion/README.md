@@ -39,6 +39,7 @@ El objetivo declarado del operador es poder sacar conclusiones con respaldo al c
 | [img/2026-11-21-fotografia.png](img/2026-11-21-fotografia.png) | Fotografía del 21 nov: solo hechos verificados, sin pronósticos ni precios | 21 nov 2026 |
 | [proyecciones-claude-2026-11-21.md](proyecciones-claude-2026-11-21.md) | Proyecciones de Claude C-01 a C-20 y su métrica de éxito. **Se recomienda que el operador no lo lea hasta después de calificar en enero** | 21 nov 2026 |
 | [guia-operador-enero-2027.md](guia-operador-enero-2027.md) | **Empezar por aquí en enero.** Fases, casillas y mensajes exactos para Claude y Gemini | 30 dic 2026 |
+| [evaluacion-2027-01/](evaluacion-2027-01/LEEME.md) | Hoja corta para evaluadores humanos (Word y PDF), su generador y la correspondencia con los ítems | Borrador sin fuentes, 30 dic 2026 |
 | [adenda-herramientas-2026-12-30.md](adenda-herramientas-2026-12-30.md) | Las Gems pasaron a *skills*, el evaluador será Gemini 4 Neon en High, Claude pasó a Opus 5.6 y la participación del operador cambia (§6) | 30 dic 2026 |
 | [declaraciones-operador.md](declaraciones-operador.md) | Declaraciones del operador sobre su saturación y su papel, citadas textualmente; se leen junto a sus calificaciones | Solo se agregan entradas |
 
