@@ -38,6 +38,8 @@ El objetivo declarado del operador es poder sacar conclusiones con respaldo al c
 | [interconexiones-candidatas-2026-11-21.md](interconexiones-candidatas-2026-11-21.md) | 13 noticias del operador verificadas, patrones candidatos con lectura adversa y predicciones I-1 a I-4 | 21 nov 2026; incluye la fotografía del día |
 | [img/2026-11-21-fotografia.png](img/2026-11-21-fotografia.png) | Fotografía del 21 nov: solo hechos verificados, sin pronósticos ni precios | 21 nov 2026 |
 | [proyecciones-claude-2026-11-21.md](proyecciones-claude-2026-11-21.md) | Proyecciones de Claude C-01 a C-20 y su métrica de éxito. **Se recomienda que el operador no lo lea hasta después de calificar en enero** | 21 nov 2026 |
+| [guia-operador-enero-2027.md](guia-operador-enero-2027.md) | **Empezar por aquí en enero.** Fases, casillas y mensajes exactos para Claude y Gemini | 30 dic 2026 |
+| [adenda-herramientas-2026-12-30.md](adenda-herramientas-2026-12-30.md) | Las Gems pasaron a *skills*, el evaluador será Gemini 4 Neon en High, Claude pasó a Opus 5.6 y la participación del operador cambia (§6) | 30 dic 2026 |
 | [declaraciones-operador.md](declaraciones-operador.md) | Declaraciones del operador sobre su saturación y su papel, citadas textualmente; se leen junto a sus calificaciones | Solo se agregan entradas |
 
 ## Reglas de esta carpeta
@@ -82,14 +84,14 @@ Se marcan aquí a medida que se cumplen, con su fecha.
 - [x] Revisar `diseno-experimento-ab.md` con ChatGPT (hasta dos rondas) y congelarlo **antes** de empezar la S16 (1 nov: dos rondas; congelado con la etiqueta `diseno-ab-2026-11-01`)
 - [x] S16 = brazo B del A/B (9 nov: `simulaciones/2026-11-09-sesion-16-seguimiento-extraoficial.md`)
 - [x] En lugar de una S17 completa, solo el inventario de K26-N (21 nov, decisión del operador por saturación)
-- [ ] Auditoría externa del proceso del 21 nov con ChatGPT u otra IA, nunca Gemini ([prompts/2026-11-21/P1-auditoria-externa-proceso.md](../prompts/2026-11-21/P1-auditoria-externa-proceso.md)); puede esperar a enero
+- [ ] Auditoría externa del proceso del 21 nov con ChatGPT u otra IA, nunca Gemini ([prompts/2026-11-21/P1-auditoria-externa-proceso.md](../prompts/2026-11-21/P1-auditoria-externa-proceso.md)); opcional, después del resultado provisional ([adenda](adenda-herramientas-2026-12-30.md), §5)
 - [ ] Agregar filas a `registro-errores.csv` en cada seguimiento
 
 **Evaluación (enero de 2027)**
 - [ ] Claude prepara el archivo de fuentes de resolución: solo enlaces y citas, sin conclusiones ni calificaciones. El operador revisa que no las tenga
-- [ ] El operador crea una Gem nueva, "Evaluador ICM 2027", siguiendo el anexo A del prerregistro, y archiva su respuesta en `prompts/2027-01-.../`
-- [ ] El operador califica por separado, sin ver la calificación de Gemini. **Orden sugerido:** primero califica, después mira la fotografía y al final lee el resto
-- [ ] Experimento A/B: búsquedas fijas del anexo D (3 al 10 ene), código de puntuación que reproduzca T-1 a T-9, clasificación de la contaminación y una Gem distinta con el anexo B
+- [ ] El operador crea la *skill* `evaluador-icm-2027` (antes, una Gem) con el anexo A del prerregistro y los pasos de la [adenda](adenda-herramientas-2026-12-30.md), §4, y archiva su respuesta en `prompts/2027-01-.../`
+- [ ] El operador llena su hoja corta antes de ver a Gemini; la auditoría humana queda abierta, sin plazo ([adenda](adenda-herramientas-2026-12-30.md), §6; [guía](guia-operador-enero-2027.md))
+- [ ] Experimento A/B: búsquedas fijas del anexo D (3 al 10 ene), código de puntuación que reproduzca T-1 a T-9, clasificación de la contaminación y una *skill* distinta con el anexo B (adenda, §4)
 - [ ] Construir el pipeline en Python: Brier por ítem con intervalos por *bootstrap*, entropía y métricas del registro de errores. Claude puede programarlo, pero no califica
 - [ ] Aplicar la tabla de la sección 7 del prerregistro tal cual y publicar el veredicto, sea "humo" o "valor"
 
