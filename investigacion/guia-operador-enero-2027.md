@@ -38,7 +38,7 @@
 
 ### Fase 0 — Hasta el 2 de enero: nada
 
-- [ ] No hablar con Gemini del ICM ni de sus pronósticos.
+- [ ] No hablar con Gemini del ICM, de su protocolo ni de sus pronósticos, ni darle el enlace del repositorio.
 - [ ] No crear todavía las *skills* evaluadoras.
 
 ### Fase 1 — Del 4 al 10 de enero: fuentes (Claude)
@@ -92,6 +92,7 @@ Anota mi respuesta y mi razón con mis palabras.
 **Antes de empezar:**
 - [ ] Mi hoja corta ya tiene commit, o declaré que no la haré.
 - [ ] **Memory** apagada (Settings → Personal Intelligence), con captura.
+- [ ] **Connectors:** desconecté GitHub, Gmail, Drive, Calendar y cualquier otro, con captura. Los vuelvo a conectar al terminar.
 - [ ] Las demás *skills*: copia descargada y **Uninstall**, nunca Delete.
 
 **Crear la *skill*:** Customize → Skills → Create → **Create manually**.
@@ -156,6 +157,7 @@ Respuesta:
 **Antes de empezar:**
 - [ ] La respuesta de Gemini sobre el prerregistro ya está archivada.
 - [ ] **Memory** apagada otra vez, con captura.
+- [ ] **Connectors:** desconecté GitHub, Gmail, Drive, Calendar y cualquier otro, con captura. Los vuelvo a conectar al terminar.
 - [ ] `evaluador-icm-2027` y las demás *skills* están desinstaladas.
 
 **Crear la *skill*:** igual que en la fase 3, con estos datos.
@@ -238,7 +240,9 @@ investigacion/guia-operador-enero-2027.md y haz la fase 5:
    hoja corta. No las promedies ni completes lo que dejé sin juzgar.
 3. Aplica tal cual la sección 7 del prerregistro y la sección 7 del diseño A/B.
 4. Muéstrame los desacuerdos y titula con la lectura menos favorable al método.
-5. Titula el informe "Resultado provisional", di cuántos ítems calificó solo
+5. Revisa si las respuestas de Gemini citan este repositorio, correos o chats, y
+   decláralo.
+6. Titula el informe "Resultado provisional", di cuántos ítems calificó solo
    Gemini y explícalo en palabras sencillas.
 No cambies ninguna calificación. Publica el resultado aunque sea negativo.
 ```
@@ -282,6 +286,7 @@ con mis palabras, en un documento nuevo con fecha. No cambies el resultado.
 | Hace una pregunta | Escribes solo `Aplica tus instrucciones tal cual.` y lo anotas |
 | Dice que no puede leer un archivo | Te detienes. Se corrige el archivo y se repite en un chat nuevo. Se archivan los dos intentos |
 | Menciona chats anteriores o el conflicto sin que esté en los archivos | No lo corriges. Guardas todo y se lo dices a Claude como posible contaminación |
+| Cita este repositorio, tus correos o archivos que no le diste | No lo corriges ni repites la evaluación. Guardas todo y se declara como contaminación |
 | Neon no aparece o el menú cambió | Te detienes y mandas una captura a Claude antes de seguir |
 | Pegaste el mensaje equivocado | No borras el chat. Abres uno nuevo y lo anotas |
 

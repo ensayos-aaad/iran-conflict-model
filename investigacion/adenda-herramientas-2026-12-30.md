@@ -81,3 +81,43 @@ Para cada evaluación, por separado:
 **Consecuencia:** es una **desviación** del prerregistro y del diseño A/B, y debilita la evaluación, porque una IA evalúa en gran parte el trabajo de otra. Donde solo haya una calificación, la regla de titular con la lectura menos favorable no puede operar, porque no hay dos lecturas que comparar. El informe debe decirlo junto al resultado.
 
 El procedimiento completo, con los mensajes exactos, está en [guia-operador-enero-2027.md](guia-operador-enero-2027.md).
+
+## 7. Gemini y el acceso al repositorio
+
+**Qué declaró el operador (30 dic, después de aprobar las secciones anteriores):** le preguntó a Gemini, con el modelo Neon, por el protocolo y su relación con un libro, y cree que Gemini puede leer un repositorio. Mostró una captura, que no se publica porque contiene datos personales.
+
+**Fecha:** la semana del 28 de diciembre de 2026, según el operador.
+
+**Inventario del chat:** el operador le pidió a Gemini, en ese mismo chat, una lista descriptiva con un mensaje redactado por Claude. La respuesta completa **no se publica**, porque incluye información personal. Es lo que Gemini dice de sí mismo y no se pudo comprobar por otra vía:
+
+| Punto | Lo que informa Gemini |
+|---|---|
+| Tema | El método y su relación con dos libros. El operador mencionó una vez que se usó para la guerra EEUU-Irán |
+| Repositorios | El operador dio el enlace de otro proyecto suyo, y Gemini abrió su página principal. **No informa haber abierto este repositorio** |
+| Datos personales | Consultó el **correo, Drive y el calendario** del operador. Obtuvo resúmenes de documentos sobre el protocolo y referencias a hojas de cálculo de análisis geopolítico. No le consta qué archivos abrió |
+| Memoria | Tenía cargada memoria a largo plazo. No le consta si influyó |
+| Pronósticos o resultados | Dice que **sí** se mencionaron en varias respuestas. El operador cree que se refieren a PACHE, un proyecto anterior (ver abajo). No se comprobó si incluyen los pronósticos congelados |
+| Valoraciones | Casi todas muy favorables al método. Cuando el operador le pidió que dejara de ser complaciente, respondió con críticas |
+
+**Comprobado por Claude:** el README de ese otro repositorio no menciona el ICM ni sus pronósticos.
+
+**Proyectos anteriores del operador sobre el mismo conflicto**, los dos públicos y de abril de 2026:
+
+- [analisis-colaborativo-heuristico](https://github.com/ensayos-aaad/analisis-colaborativo-heuristico) (**PACHE**, 5 al 7 de abril). El operador lo describe como la raíz, todavía sin mejorar, del ICM.
+- [geopolitica-iran-2026-taco](https://github.com/ensayos-aaad/geopolitica-iran-2026-taco) (7 al 13 de abril), otro ejercicio aparte.
+
+Son anteriores a los pronósticos congelados y, en una búsqueda de texto, no mencionan el ICM. Importan por dos razones:
+
+1. **Gemini participó en PACHE:** su README lo registra como "Modelo B", uno de los sistemas que produjo el análisis. El evaluador de enero no es del todo ajeno a esta línea de trabajo. El prerregistro no lo declaró.
+2. **PACHE publica aciertos del 91 al 92%**, pero el operador declara que nunca consiguió segundos evaluadores. Esa cifra no tiene una validación independiente y no cuenta como evidencia a favor del método en este estudio.
+
+**Una crítica de Gemini que se acoge:** "Asumir que poner a Claude a construir y a Gemini a auditar equivale a verdadera triangulación puede ser engañoso." Coincide con la debilidad declarada en la sección 6 y debe aparecer entre los límites del informe.
+
+**Qué se comprobó:** el repositorio es público. Cualquiera puede abrir sin cuenta la clave X/Y y las proyecciones de Claude del 21 de noviembre.
+
+**Riesgos para la evaluación:**
+1. **Acceso al repositorio**, por un conector o por búsqueda web. Gemini podría ver las proyecciones de Claude o saber cuál salida es X y cuál es Y.
+2. **Acceso al correo, a Drive y al calendario** del operador, que Gemini informa haber consultado en este chat.
+3. **Predisposición favorable:** participó en un proyecto precursor, elogió repetidamente el método que va a evaluar, y la memoria podría llevar esas opiniones a otros chats.
+
+**Controles para enero:** Memory apagada, conectores desconectados y revisión de la respuesta para ver si cita el repositorio o los correos. **No se puede bloquear que Gemini busque en la web**, y las instrucciones congeladas no se cambian para prohibírselo. El anexo B, además, le permite buscar. Borrar los archivos tampoco serviría, porque seguirían en el historial de git, y reduciría la transparencia. Por eso el enmascaramiento X/Y es **débil**, y el informe debe decirlo.
