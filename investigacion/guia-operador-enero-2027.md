@@ -21,7 +21,7 @@
 
 ## 2. Reglas de oro
 
-1. **Tu hoja corta va primero.** Gemini corre después de que tenga commit, o de que declares que no la harás.
+1. **Las hojas cortas van primero.** Gemini corre después de que se publiquen sus huellas, o de que declares que no habrá.
 2. **Los mensajes se pegan tal cual**, sin agregar saludos, contexto ni opiniones.
 3. **Un chat nuevo por evaluación.**
 4. **No se repite una evaluación porque el resultado no guste.** Solo si falla técnicamente, y se archivan los dos intentos.
@@ -35,6 +35,18 @@
 **No leas hasta cerrar tu hoja corta:** las proyecciones de Claude del 21 nov, la fotografía de ese día y la clave X/Y.
 
 ## 3. Las fases
+
+**Calendario acordado el 30 dic 2026.** Solo el plazo del 3 al 10 de enero para las búsquedas del A/B es fijo (diseño A/B, §8). Lo demás se puede mover, siempre en este orden.
+
+| Fecha | Qué pasa | Fase |
+|---|---|---|
+| Desde el 30 dic | Invitar a las personas, sin darles la hoja ni detalles del proyecto | — |
+| 4 al 10 ene | Claude busca las fuentes y prepara la hoja en Word y PDF | 1 |
+| Hasta el 11 ene (festivo) | Reviso que la hoja no tenga conclusiones y la imprimo | 1 |
+| Martes 12 ene | Reparto la hoja y lleno la mía | 2 |
+| Viernes 22 ene | Fecha límite para recogerlas | 2 |
+| 23 al 29 ene | Se publican las huellas y después califica Gemini | 2, 3 y 4 |
+| Fin de enero | Resultado provisional | 5 |
 
 ### Fase 0 — Hasta el 2 de enero: nada
 
@@ -54,8 +66,8 @@ Haz la fase 1:
    conclusiones ni calificaciones. Incluye la línea base y el inventario de K26-N.
 2. Expediente del A/B con las búsquedas fijas del anexo D, tal cual, archivando
    todos los resultados.
-3. Una hoja corta en blanco para mí: los ítems del prerregistro y Q1 a Q8, en
-   lenguaje sencillo, con la regla y dónde están sus fuentes.
+3. Una hoja corta en blanco, en Word y en PDF, lista para imprimir, para mí y para
+   otras personas, según la sección "Contenido de la hoja corta" de la guía.
 4. Dos carpetas de paquete para Gemini, fuera del repositorio, solo con los
    archivos permitidos en cada una.
 
@@ -84,13 +96,46 @@ Anota mi respuesta y mi razón con mis palabras.
 ```
 
 - [ ] Cada ítem tiene SÍ, NO, INDETERMINADO o NO PUEDO JUZGAR.
-- [ ] Aprobé el commit de mi hoja. **Desde aquí no la cambio.**
+- [ ] Guardé mi hoja según "Dónde se guarda cada hoja". **Desde aquí no la cambio.**
 - [ ] O bien: decidí no llenarla, y Claude lo dejó declarado antes de la fase 3.
+
+**Contenido de la hoja corta.** Una pregunta por bloque, con la regla en palabras sencillas, las fuentes impresas (medio, fecha y cita textual, no solo el enlace), las casillas SÍ / NO / INDETERMINADO / NO PUEDO JUZGAR y una línea para la razón. Son 13 preguntas:
+
+| Grupo | Ítems |
+|---|---|
+| Prerregistro, Grupo 3 | 3.1 a 3.6 (3.2 a 3.6 son también Q1 a Q5) |
+| Estructura | T1 y K26-T |
+| Predicciones | P-1, P-2 (es también Q6) y P-3 |
+| Solo del A/B | Q7 y Q8 |
+
+- **No lleva** probabilidades, hipótesis, nombres de escenarios ni pistas de qué respuesta favorece al método.
+- **Queda fuera** 3.7, que ya estaba resuelto, y K26-N, porque exige comparar dos inventarios. K26-N puede ofrecerse aparte a quien tenga formación en el tema.
+- **El texto simplificado no cambia la regla.** La regla congelada va completa en un anexo de la hoja, y si hay diferencia, vale ella.
+
+**Si participan otras personas (meta: dos o más; mínimo, una):**
+- [ ] Cada una llena su hoja **sola**, sin hablarlo con las demás ni conmigo y sin usar una IA. Puede buscar más fuentes por su cuenta; si lo hace, las anota.
+- [ ] No le conté qué predijo el método, qué espero que salga ni qué respondió otra persona.
+- [ ] Si pregunta por una regla, le leo la regla. No le sugiero la respuesta.
+- [ ] Anotó su formación u ocupación, si me conoce y si ya sabía algo del proyecto.
+- [ ] Aceptó que sus respuestas se publiquen. **Se publican con un código (E1, E2…), sin su nombre.**
+- [ ] Le pedí que no busque este proyecto en internet hasta entregar su hoja.
+- [ ] Todas las hojas se entregaron **antes** del resultado provisional y se archivaron sin corregirlas.
+
+**Dónde se guarda cada hoja.** El repositorio es público y Gemini podría leerlo, así que las respuestas no se suben hasta que termine:
+
+| Qué | Dónde | Cuándo se publica |
+|---|---|---|
+| Hoja **en blanco**, Word y PDF | En el repositorio | En la fase 1 |
+| **Huella SHA-256** de cada hoja transcrita, que prueba que no cambió después | En el repositorio | Al terminar la fase 2 |
+| Hojas **transcritas**, con código (E1, E2…) y sin nombre | En `D:\experimento\hojas-enero-2027\`, fuera del repositorio | Al terminar la fase 4 |
+| **Papel o escaneo original**, con letra o nombre | Lo guarda el operador | **Nunca** |
+
+- [ ] Las huellas tienen commit y push. **Desde aquí no se hace otro push hasta terminar la fase 4.**
 
 ### Fase 3 — Gemini califica el prerregistro
 
 **Antes de empezar:**
-- [ ] Mi hoja corta ya tiene commit, o declaré que no la haré.
+- [ ] Las huellas de las hojas cortas ya están publicadas, o declaré que no habrá hojas.
 - [ ] **Memory** apagada (Settings → Personal Intelligence), con captura.
 - [ ] **Connectors:** desconecté GitHub, Gmail, Drive, Calendar y cualquier otro, con captura. Los vuelvo a conectar al terminar.
 - [ ] Las demás *skills*: copia descargada y **Uninstall**, nunca Delete.
@@ -148,7 +193,7 @@ hora. No la resumas, no la comentes y no la compares con mi hoja.
 Respuesta:
 ```
 
-- [ ] Respuesta archivada y commit aprobado.
+- [ ] Respuesta archivada y commit aprobado, **sin push**.
 - [ ] Descargué una copia de `evaluador-icm-2027` y la desinstalé.
 - [ ] Volví a encender Memory y a instalar mis otras *skills*, si las necesito (nunca `revisor-prerregistro-icm`).
 
@@ -224,20 +269,21 @@ hora. No la resumas, no la comentes y no la compares con mi hoja.
 Respuesta:
 ```
 
-- [ ] Respuesta archivada y commit aprobado.
-- [ ] Desinstalé la *skill*, con copia, y volví a encender Memory.
+- [ ] Respuesta archivada y commit aprobado, **sin push**.
+- [ ] Desinstalé la *skill*, con copia, y volví a encender Memory y los conectores.
+- [ ] Claude comprobó las huellas, agregó las hojas transcritas y las subió junto con las dos respuestas de Gemini.
 
 ### Fase 5 — Cálculo y resultado provisional (Claude)
 
-Solo cuando estén archivadas **las dos calificaciones de Gemini**.
+Solo cuando estén archivadas **las dos calificaciones de Gemini** y las hojas cortas de las otras personas, si las hay.
 
 ```text
 Gemini ya calificó las dos evaluaciones y todo tiene commit. Lee
 investigacion/guia-operador-enero-2027.md y haz la fase 5:
 1. Escribe el código de puntajes y comprueba que reproduce los casos T-1 a T-9
    antes de usar datos reales.
-2. Calcula con la calificación de Gemini y, aparte, con lo que yo marqué en mi
-   hoja corta. No las promedies ni completes lo que dejé sin juzgar.
+2. Calcula con la calificación de Gemini y, aparte, con cada hoja corta (la mía y
+   las de otras personas). No las promedies ni completes lo que quedó sin juzgar.
 3. Aplica tal cual la sección 7 del prerregistro y la sección 7 del diseño A/B.
 4. Muéstrame los desacuerdos y titula con la lectura menos favorable al método.
 5. Revisa si las respuestas de Gemini citan este repositorio, correos o chats, y

@@ -32,7 +32,7 @@
 
 **Recordatorio previo.** Claude se lo muestra al operador antes de empezar cada evaluación con Gemini, y no se sigue hasta completarlo:
 
-- [ ] La hoja corta del operador ya tiene commit, o se declaró que no la hará.
+- [ ] Las huellas SHA-256 de las hojas cortas ya están publicadas, o se declaró que no habrá hojas.
 - [ ] **Memory** apagada, con captura (Settings → Personal Intelligence). Se vuelve a encender al terminar.
 - [ ] Las demás *skills* desinstaladas, con copia descargada. Se vuelven a instalar al terminar.
 - [ ] Archivos listos y revisados, sin conclusiones de Claude.
@@ -74,6 +74,7 @@ Para cada evaluación, por separado:
 
 - **La parte de las IA se completa en enero:** Claude prepara las fuentes y calcula; Gemini califica las dos evaluaciones completas.
 - **El operador llena una hoja corta antes de ver a Gemini**, solo con lo que pueda comprobar leyendo. Lo demás se marca "NO PUEDO JUZGAR": cuenta como ítem sin calificar por el operador, nunca como SÍ, NO o INDETERMINADO. Si no la llena, se declara.
+- **Otras personas pueden llenar la misma hoja corta.** El prerregistro (§8) permite un tercer evaluador humano si aparece "antes de enero". El operador se propuso el 30 dic conseguir dos o más, pero responderían en enero, así que se declara como desviación. Cada hoja se reporta por separado, con un código y sin el nombre de la persona. Como el repositorio es público, las respuestas se publican solo después de que Gemini termine; antes se publica su huella SHA-256.
 - **En el A/B, los hechos y las equivalencias los califica solo Gemini.**
 - **El resultado de enero se titula "provisional"** e informa cuántos ítems calificó solo Gemini.
 - **La auditoría humana queda abierta, sin plazo.** Quien audite después conocerá el resultado, así que no equivale a una calificación independiente.
